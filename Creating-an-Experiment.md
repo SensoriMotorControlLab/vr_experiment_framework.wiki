@@ -151,6 +151,8 @@ In ```ExperimentController.cs``` we have a switch statement in the function ```B
 ```trial``` : A ```Trial``` object provided by UXF that allows us to access any properties defined in the JSON
 ```angles``` : A list of floats that is psuedo-randomly shuffled supplied by ```per_block_targetListToUse```. Based on the current block in the experiment, it will grab the list of floats from the JSON. For example, if the value of ```per_block_targetListToUse``` is currently ```tl2``` it will find the key ```tl2``` in the JSON and grab the associated list of floats, shuffle it, and be placed in the variable ```angles```.
 
+# Best Practices
+
 
 
 WIP
