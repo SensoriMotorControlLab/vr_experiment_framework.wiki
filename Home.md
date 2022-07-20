@@ -15,7 +15,7 @@ Note: We also have a helper app to create working JSON files in a GUI (WIP).
 - Billiard type tasks (e.g. the pingolf experiment)
 - Driving / trail making tasks 
 
-Please see our [[Pinball Experiment|Pinball-Experiment]] and [[Reach to Target Experiment|Reach-to-Target-Experiment]] pages for examples!
+Please see our [[Pinball Experiment|Pinball-Experiment]] and [[Reach to Target Experiment|Reach-to-Target-Task]] pages for examples!
 
 For paradigms like visuomotor rotations, we also have hardware and accessories you can use in the lab.
 
