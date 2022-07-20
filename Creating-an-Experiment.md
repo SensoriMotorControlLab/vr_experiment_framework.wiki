@@ -153,6 +153,24 @@ In ```ExperimentController.cs``` we have a switch statement in the function ```B
 
 # Best Practices
 
+## Steps
+Each experiment is broken down into steps. For example, in pinball:
+Step 0. Checks for user input to launch to ball.
+Step 1. Ball in motion. Tracks ball, checking if the ball hits the target or stops.
+Step 2. Ball is stopped. Pause the screen, update the score, prepare for the next trial.
+
+By using Switch statements (`switch (currentStep)`) in conjunction with the `IncrementStep()` function, all experiments can be more consistent. 
+
+
+## Tracking
+Certain game objects and values need to be tracked in each experiment. All tracked values are exported to a CSV file at the end of the experiment. 
+
+The 'key' of each tracked value becomes the name of a column in the CSV.
+
+### AddTrackedPosition/Rotation
+
+`ExperimentController.AddTrackedPosition()` and `AddTrackedRotation()` tracks the position/rotation of the provided game object every fixed update. 
+When an object is being tracked, the time is also collected every fixed update. These functions should be called in `Setup()` so that the timestamps are consistent with all tracked objects. 
 
 
 WIP
