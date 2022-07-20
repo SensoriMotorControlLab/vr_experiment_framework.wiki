@@ -155,9 +155,13 @@ In ```ExperimentController.cs``` we have a switch statement in the function ```B
 
 ## Steps
 Each experiment is broken down into steps. For example, in pinball:
+
 Step 0. Checks for user input to launch to ball.
+
 Step 1. Ball in motion. Tracks ball, checking if the ball hits the target or stops.
+
 Step 2. Ball is stopped. Pause the screen, update the score, prepare for the next trial.
+
 
 By using Switch statements (`switch (currentStep)`) in conjunction with the `IncrementStep()` function, all experiments can be more consistent. 
 
@@ -170,7 +174,24 @@ The 'key' of each tracked value becomes the name of a column in the CSV.
 ### AddTrackedPosition/Rotation
 
 `ExperimentController.AddTrackedPosition()` and `AddTrackedRotation()` tracks the position/rotation of the provided game object every fixed update. 
+
 When an object is being tracked, the time is also collected every fixed update. These functions should be called in `Setup()` so that the timestamps are consistent with all tracked objects. 
+
+### LogObjectPosition
+
+`ExperimentController.LogObjectPosition()` adds a Vector3 to the CSV. This method splits the x, y, and z values into separate keys.
+
+`'key', 0,1,2` turns into
+
+`key_x, 0`, `key_y, 1`, `key_z, 2`
+
+
+
+This is useful for:
+
+1. Collecting the positions of objects that don't move, such as the home position.
+
+2. Collecting Vector3s that aren't positions, such as velocity vectors.
 
 
 WIP
