@@ -181,7 +181,7 @@ When an object is being tracked, the time is also collected every fixed update. 
 
 `ExperimentController.LogObjectPosition()` adds a Vector3 to the CSV. This method splits the x, y, and z values into separate keys.
 
-`'key', 0,1,2` turns into
+`'key', 0,1,2` turns into:
 
 `key_x, 0`, `key_y, 1`, `key_z, 2`
 
@@ -192,6 +192,11 @@ This is useful for:
 1. Collecting the positions of objects that don't move, such as the home position.
 
 2. Collecting Vector3s that aren't positions, such as velocity vectors.
+
+
+### Collecting other results
+
+To add individual strings, ints, or floats to the CSV, use `ExperimentController.Session.CurrentTrial.result["key"] = value`
 
 
 WIP
