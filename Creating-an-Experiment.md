@@ -21,7 +21,7 @@ By the end of this tutorial you will understand:
 # Creating a JSON
 This section will go over how to create a JSON file and some reserved keywords used in our framework.
 
-**COMING SOON: A GUI for creating the required JSON files is in development**
+**A GUI for creating the required JSON files is available [here](https://github.com/SensoriMotorControlLab/jsons_for_vef).**
 
 Our framework uses the UXF framework, which uses JSON files to configure experiments. These are stored in StreamingAssets and usually have the following structure:
 ```json
