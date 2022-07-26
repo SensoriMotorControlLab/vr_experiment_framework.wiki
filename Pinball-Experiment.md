@@ -3,7 +3,7 @@ Documentation WIP
 
 ### Description of how it works
 
-The user pulls back a spring to launch a ball towards a target.
+The user either pulls back a spring or drags in a direction in order to launch a ball towards a target.
 
 Setup:
 
