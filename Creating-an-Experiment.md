@@ -177,7 +177,7 @@ The 'key' of each tracked value becomes the name of a column in the CSV.
 
 When an object is being tracked, the time is also collected every fixed update. These functions should be called in `Setup()` so that the timestamps are consistent with all tracked objects. 
 
-**These methods don't need to be called each frame- by calling it once, the added object is added to a list in ExperimentController that tracks the object's position/rotation each FixedUpdate.**
+**These methods don't need to be called each frame- by calling it once, the added object is added to a list in ExperimentController, in which each tracked object's position/rotation is recorded every FixedUpdate.**
 
 ### LogObjectPosition
 
