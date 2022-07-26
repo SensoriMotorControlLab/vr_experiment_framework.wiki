@@ -17,10 +17,14 @@ Step 0:
 
 The user clicks, and drags their mouse in the opposite direction that they want the ball to go. 
 * Detects user click, then:
-* Draws the direction indicator.
 * Starts the timer.
+If Spring mode:
+* Draws the direction indicator or arc.
 * Calculates the direction.
 * Fires pinball once the mouse button is lifted.
+If Flick mode:
+* Sets flick start time.
+* Flicks pinball once the mouse button is lifted.
 
 `FirePinball()`:
 * Stops timer.
@@ -31,6 +35,11 @@ The user clicks, and drags their mouse in the opposite direction that they want 
 * Calculates `pinballAlignedTargetPosition`.
 * Starts tracking pinball using `AddTrackedObject`.
 * Increments step.
+
+`FlickPinball()`:
+* Calculates the direction.
+* Calls `FirePinball()`.
+
 
 Step 1:
 
