@@ -5,7 +5,11 @@ Two different cars are used to get participants from the start to the finish. Ca
 ### List of JSON parameters
 | Key | Value | Description |
 |-----|-------|-------------|
-|carPastMidpoint| boolean| determines if the car |
+|per_block_n| int| # of trials per block|
+|exp_record_score| boolean| records the # of errors participants makes across the experiment|
+|per_block_hand | string| records which hand the participant uses on each block|
+|per_block_type| string| the kind of trial that participants will deal with (rotation or no rotation)|
+
 
 
 
